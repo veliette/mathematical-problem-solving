@@ -23,7 +23,7 @@ Since Ana is already included, we must choose 2 additional students from the rem
 
 The number of ways to do this is:
 
-$$
+$\
 \binom{6}{2}
 =
 \frac{6!}{2!(6-2)!}
@@ -33,7 +33,7 @@ $$
 \frac{6\cdot5}{2}
 =
 15.
-$$
+\$
 
 Therefore, there are exactly 15 different committees that include Ana.
 
