@@ -47,30 +47,30 @@ The order in which these two students are selected does not matter because a com
 
 To count the possible committees, we first consider the number of ordered selections of 2 students from 6 candidates:
 
-\[
+```math
 P(6,2)=\frac{6!}{(6-2)!}
 =\frac{6!}{4!}
 =6\cdot5=30.
-\]
+```
 
 However, each committee is counted twice in this total: once for each possible ordering of its two selected members.
 
 Since there are
 
-\[
+```math
 2!=2
-\]
+```
 
 possible orderings of two students, we divide the number of ordered selections by \(2!\).
 
 Thus, the number of distinct committees is
 
-\[
+```math
 \binom{6}{2}
 =\frac{P(6,2)}{2!}
 =\frac{30}{2}
 =\boxed{15}.
-\]
+```
 
 Therefore, there are exactly **15 different committees** of 3 students that include Ana.
 
@@ -82,17 +82,17 @@ The result can be checked by considering variations of the original problem:
 
 If Ana and Bruno must both be included, only one additional student must be selected from the remaining 5:
 
-\[
+```math
 \binom{5}{1}=5.
-\]
+```
 
 **Case 2: Three members are required.**
 
 If Ana, Bruno, and Carlos must all be included, the committee is already complete. There is exactly one possible selection:
 
-\[
+```math
 \binom{4}{0}=1.
-\]
+```
 
 These cases support the reasoning used in the original problem: mandatory members are selected first, and the remaining positions determine how many additional students must be chosen.
 
@@ -117,9 +117,9 @@ The variations helped me understand how the number of available positions decrea
 
 This is represented mathematically by:
 
-\[
+```math
 \binom{n}{0}=1
-\]
+```
 
 The main lesson was that combinatorial formulas must be interpreted in the context of the problem rather than applied mechanically.
 
