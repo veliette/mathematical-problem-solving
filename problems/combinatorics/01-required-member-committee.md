@@ -1,9 +1,9 @@
 # Problem 01 — Counting Committees with a Required Member
 
 **Category:** Combinatorics  
-**Difficulty:** Easy
-**Date:** December 19, 2026
-**Status:** Completed
+**Difficulty:** Easy  
+**Date:** December 19, 2026  
+**Status:** Completed  
 
 ## Problem Statement
 
