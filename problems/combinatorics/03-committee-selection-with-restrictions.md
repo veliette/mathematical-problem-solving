@@ -1,9 +1,9 @@
 # Problem 03 — Committee Selection with Restrictions
 
 **Category:** Combinatorics  
-**Difficulty:** 3/5  
+**Difficulty:** Moderate  
 **Date:** December 20, 2026  
-**Status:** Completed
+**Status:** Completed  
 
 ## Problem Statement
 
@@ -42,9 +42,9 @@ I also considered a second approach: dividing valid committees into disjoint cas
 
 Let:
 
-- \(F_1\) be the set of committees containing Ana and Bruno.
-- \(F_2\) be the set of committees containing Bruno and Carlos.
-- \(F_3\) be the set of committees containing Carlos and Diana.
+- ```mathF_1``` be the set of committees containing Ana and Bruno.
+- ```mathF_2``` be the set of committees containing Bruno and Carlos.
+- ```mathF_3``` be the set of committees containing Carlos and Diana.
 
 The total number of possible committees is:
 
@@ -60,7 +60,7 @@ Each individual forbidden set contains:
 
 Now, consider the pairwise intersections.
 
-For \(F_1\cap F_2\), the committee must contain Ana, Bruno, and Carlos. One additional student must be selected from the remaining five:
+For ```mathF_1\cap F_2```, the committee must contain Ana, Bruno, and Carlos. One additional student must be selected from the remaining five:
 
 ```math
 |F_1\cap F_2|=\binom{5}{1}=5
@@ -72,7 +72,7 @@ Similarly:
 |F_2\cap F_3|=\binom{5}{1}=5
 ```
 
-For \(F_1\cap F_3\), all four special students must be selected:
+For ```mathF_1\cap F_3```math, all four special students must be selected:
 
 ```math
 |F_1\cap F_3|=\binom{4}{0}=1
@@ -114,11 +114,11 @@ S=\{\text{Ana, Bruno, Carlos, Diana}\}
 
 The other four students are Elena, Felipe, Gabriela, and Hugo.
 
-A valid committee cannot contain three or four students from \(S\), because every selection of three students from this group contains at least one forbidden pair.
+A valid committee cannot contain three or four students from ```mathS```, because every selection of three students from this group contains at least one forbidden pair.
 
 Therefore, we consider three mutually exclusive cases.
 
-**Case 1: Exactly two students from \(S\).**
+**Case 1: Exactly two students from ```mathS```.**
 
 The valid pairs are:
 
@@ -134,7 +134,7 @@ There are three valid pairs. For each pair, we select two additional students fr
 =18
 ```
 
-**Case 2: Exactly one student from \(S\).**
+**Case 2: Exactly one student from ```mathS```.**
 
 We select one of the four special students and three of the remaining four:
 
@@ -144,7 +144,7 @@ We select one of the four special students and three of the remaining four:
 =16
 ```
 
-**Case 3: No students from \(S\).**
+**Case 3: No students from ```mathS```.**
 
 All four committee members must come from the remaining four students:
 
@@ -164,7 +164,7 @@ Both methods produce the same result.
 
 The inclusion-exclusion method is valid because it corrects the overcounting caused by overlapping forbidden sets.
 
-An element belonging to exactly two forbidden sets is initially subtracted twice and then added back once, leaving a net contribution of \(-1\).
+An element belonging to exactly two forbidden sets is initially subtracted twice and then added back once, leaving a net contribution of ```math-1```.
 
 An element belonging to all three forbidden sets is initially subtracted three times and added back three times through the pairwise intersections. Its contribution becomes zero, so the triple intersection must be subtracted once more.
 
@@ -172,8 +172,8 @@ Thus, every invalid committee is excluded exactly once, while every valid commit
 
 For the second method, the cases are exhaustive and mutually exclusive:
 
-- A valid committee contains at most two students from \(S\).
-- Every valid committee therefore belongs to exactly one of the three cases: zero, one, or two students from \(S\).
+- A valid committee contains at most two students from ```mathS```.
+- Every valid committee therefore belongs to exactly one of the three cases: zero, one, or two students from ```mathS```.
 
 Consequently, adding the counts of these cases counts every valid committee exactly once.
 
@@ -194,7 +194,7 @@ An additional observation is:
 F_1\cap F_3=F_1\cap F_2\cap F_3
 ```
 
-Any committee belonging to \(F_1\cap F_3\) must contain Ana, Bruno, Carlos, and Diana. Since the committee has exactly four members, it necessarily belongs to \(F_2\) as well.
+Any committee belonging to ```mathF_1\cap F_3``` must contain Ana, Bruno, Carlos, and Diana. Since the committee has exactly four members, it necessarily belongs to ```mathF_2``` as well.
 
 ## Mistakes and Improvements
 
