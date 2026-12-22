@@ -1,4 +1,4 @@
-# Problem 004 — Committee Selection with Multiple Restrictions
+# Problem 04 — Committee Selection with Multiple Restrictions
 
 **Category:** Combinatorics  
 **Difficulty:** Moderate-Hard  
