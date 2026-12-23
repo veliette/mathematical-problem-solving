@@ -214,7 +214,6 @@ Any committee belonging to $`F_1\cap F_3`$ must contain Ana, Bruno, Carlos, and 
 
 ## References
 
-- No external mathematical sources were used.
-- The initial approach, calculations, and case classification were developed by me.
-- ChatGPT provided guided questions, conceptual explanations, and feedback during the solution and proof refinement.
-- The final solution was organized with assistance from ChatGPT.
+- Used Assistance for conceptual clarification and feedback on the mathematical reasoning and written explanation.
+- The problem-solving process included independent attempts, guided corrections, and verification through variations of the original problem.
+- No external mathematical references were used.
