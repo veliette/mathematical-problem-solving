@@ -164,7 +164,7 @@ Because the teams are distinct, the number of assignments for each distribution 
 
 ```math
 3\cdot\frac{6!}{4!1!1!}=90
-\]
+```
 
 **Distribution (3, 2, 1):**
 
@@ -206,14 +206,14 @@ This independently confirms the inclusion-exclusion result.
 
 - **Can I generalize the result?**
 
-  Yes. For \(m\) distinct students assigned to $`n`$ distinct teams, with every team receiving at least one student, inclusion-exclusion gives:
+  Yes. For $`m`$ distinct students assigned to $`n`$ distinct teams, with every team receiving at least one student, inclusion-exclusion gives:
 
-  ```math
+```math
   \boxed{
   N=\sum_{k=0}^{n}(-1)^k
   \binom{n}{k}(n-k)^m
   }
-  ```
+```
 
 - **What variation would make the problem harder?**
 
