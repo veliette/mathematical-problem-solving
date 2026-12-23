@@ -261,6 +261,6 @@ The sum agrees with the result obtained through the case-counting method.
 
 ## References
 
-- **External guidance:** ChatGPT provided conceptual explanations, guided questions, hints, and feedback during the development of both counting methods.
-- **Independent work:** The mathematical calculations, identification of intersections, construction of the case classification, and final verification were developed through the problem-solving process.
-- No external problem source or solution was used.
+- Used Assistance for conceptual clarification and feedback on the mathematical reasoning and written explanation.
+- The problem-solving process included independent attempts, guided corrections, and verification through variations of the original problem.
+- No external mathematical references were used.
