@@ -1,7 +1,7 @@
 # Problem 04 — Committee Selection with Multiple Restrictions
 
 **Category:** Combinatorics  
-**Difficulty:** Moderate-Hard  
+**Difficulty:** Moderate (3/5)  
 **Date:** December 22, 2026  
 **Status:** Completed  
 
