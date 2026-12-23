@@ -1,7 +1,7 @@
 # Problem 02 — Counting Committees with Incompatible Members
 
 **Category:** Combinatorics  
-**Difficulty:** Easy–Moderate  
+**Difficulty:** Easy–Moderate (2/5)  
 **Date:** December 19, 2026  
 **Status:** Completed  
 
