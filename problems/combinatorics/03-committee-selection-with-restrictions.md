@@ -1,7 +1,7 @@
 # Problem 03 — Committee Selection with Restrictions
 
 **Category:** Combinatorics  
-**Difficulty:** Moderate  
+**Difficulty:** Moderate (3/5)  
 **Date:** December 20, 2026  
 **Status:** Completed  
 
