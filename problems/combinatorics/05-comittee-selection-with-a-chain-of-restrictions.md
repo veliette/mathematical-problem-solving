@@ -1,7 +1,7 @@
 # Problem 05 — Committee Selection with a Chain of Restrictions
 
 **Category:** Combinatorics  
-**Difficulty:** Moderate 3/5  
+**Difficulty:** Moderate (3/5)  
 **Date:** December 22, 2026  
 **Status:** Completed
 
