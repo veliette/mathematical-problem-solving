@@ -1,9 +1,9 @@
 # Problem XX — Title
 
-**Category:** 
-**Difficulty:** 1–5
-**Date:**
-**Status:**
+**Category:**  
+**Difficulty:** 1–5  
+**Date:**  
+**Status:**  
 
 ## Problem Statement
 
