@@ -54,6 +54,33 @@ templates/
 └── problem-template.md
 ```
 
+## Problem Index
+
+This repository currently contains seven completed mathematical problems, organized into two areas of study.
+
+### Combinatorics
+
+| Problem | Topic |
+|---|---|
+| [Problem 01](problems/combinatorics/01-required-member-committee.md) | Required Member Committee |
+| [Problem 02](problems/combinatorics/02-excluded-member-committee.md) | Excluded Member Committee |
+| [Problem 03](problems/combinatorics/03-committee-selection-with-restrictions.md) | Committee Selection with Restrictions |
+| [Problem 04](problems/combinatorics/04-committee-selection-with-multiple-restrictions.md) | Committee Selection with Multiple Restrictions |
+| [Problem 05](problems/combinatorics/05-committee-selection-with-a-chain-of-restrictions.md) | Committee Selection with a Chain of Restrictions |
+| [Problem 06](problems/combinatorics/06-assigning-students-to-teams.md) | Assigning Students to Teams |
+
+### Probability
+
+| Problem | Topic |
+|---|---|
+| [Problem 07](problems/probability/07-drawing-without-replacement.md) | Drawing Without Replacement |
+
+**Current collection:** 7 completed problems across 2 areas of study.
+
+## Repository Resources
+
+- [Problem Template](templates/problem-template.md) — Standard structure used to document mathematical problems.
+
 ## Difficulty Scale
 
 | Level | Description |
