@@ -74,8 +74,10 @@ This repository currently contains seven completed mathematical problems, organi
 | Problem | Topic |
 |---|---|
 | [Problem 07](problems/probability/07-drawing-without-replacement.md) | Drawing Without Replacement |
+| [Problem 08](problems/probability/08-two-box-probability.md) | Two-Box Probability |
+| [Problem 09](problems/probability/09-manufacturing-suppliers.md) | Manufacturing Suppliers |
 
-**Current collection:** 7 completed problems across 2 areas of study.
+**Current collection:** 9 completed problems across 2 areas of study.
 
 ## Repository Resources
 
