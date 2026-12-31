@@ -22,7 +22,7 @@ Determine:
 
 1. The expected value $`E[X]`$.
 2. The second moment \$`E[X^2]`$.
-3. The variance $`\operatorname{Var}(X)`$.
+3. The variance $`Var(X)`$.
 4. The standard deviation $`\sigma_X`$.
 5. Interpret the results in the context of the problem.
 
@@ -38,7 +38,7 @@ Then, I calculated the expected value by multiplying each possible value by its 
 To calculate the variance, I used the identity:
 
 ```math
-\operatorname{Var}(X)=E[X^2]-(E[X])^2
+Var(X)=E[X^2]-(E[X])^2
 ```
 
 Finally, I calculated the standard deviation as the square root of the variance.
@@ -112,13 +112,13 @@ The variance measures the expected squared deviation from the expected value.
 Using the computational identity:
 
 ```math
-\operatorname{Var}(X)=E[X^2]-(E[X])^2
+Var(X)=E[X^2]-(E[X])^2
 ```
 
 Substituting:
 
 ```math
-\operatorname{Var}(X)=3.3-(1.5)^2
+Var(X)=3.3-(1.5)^2
 ```
 
 ```math
@@ -126,7 +126,7 @@ Substituting:
 ```
 
 ```math
-\boxed{\operatorname{Var}(X)=1.05}
+\boxed{Var(X)=1.05}
 ```
 
 ### 5. Standard Deviation
@@ -134,7 +134,7 @@ Substituting:
 The standard deviation is the square root of the variance:
 
 ```math
-\sigma_X=\sqrt{\operatorname{Var}(X)}
+\sigma_X=\sqrt{Var(X)}
 ```
 
 ```math
@@ -166,7 +166,7 @@ The expectation is the probability-weighted average of all possible outcomes.
 The variance can be expressed as:
 
 ```math
-\operatorname{Var}(X)=E[(X-\mu)^2]
+Var(X)=E[(X-\mu)^2]
 ```
 
 Expanding the square:
@@ -190,7 +190,7 @@ Since \(\mu=E[X]\):
 Therefore:
 
 ```math
-\boxed{\operatorname{Var}(X)=E[X^2]-(E[X])^2}
+\boxed{Var(X)=E[X^2]-(E[X])^2}
 ```
 
 The standard deviation is the nonnegative square root of the variance, returning the measurement to the original units.
@@ -208,7 +208,7 @@ Since:
 Then:
 
 ```math
-\operatorname{Var}(X)=\sum_x (x-\mu)^2P(X=x)
+Var(X)=\sum_x (x-\mu)^2P(X=x)
 ```
 
 Substituting:
@@ -229,7 +229,7 @@ Substituting:
 ```
 
 ```math
-\boxed{\operatorname{Var}(X)=1.05}
+\boxed{Var(X)=1.05}
 ```
 
 Both methods produce the same result, independently confirming the calculation.
